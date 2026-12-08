@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.tools/
+.aether/
+.qa/
+**/build/
+**/.gradle/
+android/local.properties
+*.log
+__pycache__/
+.env
+*.tsbuildinfo
+.kotlin/

@@ -1,0 +1,4 @@
+<resources>
+    <color name="brand_blue">#3866D9</color>
+    <style name="AetherApp" parent="android:style/Theme.Material.Light.NoActionBar"><item name="android:colorAccent">@color/brand_blue</item><item name="android:windowBackground">#F5F7FB</item><item name="android:windowLightStatusBar">true</item></style>
+</resources>
